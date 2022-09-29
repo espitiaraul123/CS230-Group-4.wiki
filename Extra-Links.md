@@ -1,0 +1,2 @@
+### **Case Study Project Website:** http://borg.csueastbay.edu/~grewe/CS230/Projects/Ex_Case_CodeEthics.htm
+### **Silly Bus:** http://borg.csueastbay.edu/~grewe/CS230/syllabus.htm
