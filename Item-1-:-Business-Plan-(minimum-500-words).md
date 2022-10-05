@@ -15,3 +15,4 @@ Private companies that would like to encourage their employees to stay healthy b
 ### **E. Strategy**
 
 ### **F. Slogan**
+Giving Mental Support Through Artificial Intelligence
