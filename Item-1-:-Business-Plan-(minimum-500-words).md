@@ -26,7 +26,9 @@ Private companies that would like to encourage their employees to stay healthy b
 
 Year 1
 
-Objective: Understand our market and customer needs
+Objective: 
+
+* Understand our market and customer needs
 
 Key Results: 
 
@@ -38,30 +40,42 @@ Key Results:
 
 Year 2
 
-Objective: Release Instant Mental Health to the public
+Objective: 
+* Release Instant Mental Health to the public
 
 Key Results:
-> Earn a satisfaction score of 90%
-> Gain 100k followers on social media
-> Build a mailing list of 100,000 people
+* Earn a satisfaction score of 90%
+
+* Gain 100k followers on social media
+
+* Build a mailing list of 100,000 people
 
 Year 3
 
-Objective: Increase profits
+Objective: 
+* Increase profits
 
 Key Results:
-> Hire 100 celebrities to promote us
-> Have 1M people subscribe to our free trial
-> Have 50% of our free trial users sign up for a full membership
+
+* Hire 100 celebrities to promote us
+
+* Have 1M people subscribe to our free trial
+
+* Have 50% of our free trial users sign up for a full membership
 
 Year 4
 
-Objective: Become a trusted mental health service
+Objective: 
+
+* Become a trusted mental health service
 
 Key Results:
-> Receive 20k new reviews on the app store
-> Earn a 5/5 star rating on the app store
-> Be the #1 app in the Health & Fitness category
+
+* Receive 20k new reviews on the app store
+
+* Earn a 5/5 star rating on the app store
+
+* Be the #1 app in the Health & Fitness category
 
 Year 5
 Objective:
