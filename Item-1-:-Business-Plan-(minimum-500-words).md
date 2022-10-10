@@ -26,6 +26,8 @@ Private companies that would like to encourage their employees to stay healthy b
 
 Year 1
 
+***
+
 Objective: 
 
 * Understand our market and customer needs
