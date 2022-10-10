@@ -24,9 +24,7 @@ Private companies that would like to encourage their employees to stay healthy b
 
 ### **E. Strategy** Our 5 Year Strategy
 
-Year 1
-
-***
+**Year 1**
 
 Objective: 
 
