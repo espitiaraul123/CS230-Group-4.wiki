@@ -38,7 +38,7 @@ Key Results:
 
 * Get an approval rating from the testers of at least 80%
 
-Year 2
+**Year 2**
 
 Objective: 
 * Release Instant Mental Health to the public
@@ -50,7 +50,7 @@ Key Results:
 
 * Build a mailing list of 100,000 people
 
-Year 3
+**Year 3**
 
 Objective: 
 * Increase profits
@@ -63,7 +63,7 @@ Key Results:
 
 * Have 50% of our free trial users sign up for a full membership
 
-Year 4
+**Year 4**
 
 Objective: 
 
@@ -77,7 +77,7 @@ Key Results:
 
 * Be the #1 app in the Health & Fitness category
 
-Year 5
+**Year 5**
 Objective:
 Key Results:
 
