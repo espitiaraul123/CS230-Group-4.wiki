@@ -22,17 +22,19 @@ Private companies that would like to encourage their employees to stay healthy b
 
 ### **D. Teams**
 
-### **E. Strategy**
-Our 5 Year Strategy
+### **E. Strategy** Our 5 Year Strategy
 
 Year 1
 
 Objective: Understand our market and customer needs
 
 Key Results: 
-> Interview 1000 potential customers
-> Test prototype on 10k people
-> Get an approval rating from the testers of at least 80%
+
+* Interview 1000 potential customers
+
+* Test prototype on 10k people
+
+* Get an approval rating from the testers of at least 80%
 
 Year 2
 
