@@ -3,4 +3,4 @@
 ### **B. Motivation**
 
 ### **C. Summary**
-
+Open, innovative, caring, supportive to all 
