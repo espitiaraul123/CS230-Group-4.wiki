@@ -1,1 +1,0 @@
-Open, innovative, caring, supportive to all 
