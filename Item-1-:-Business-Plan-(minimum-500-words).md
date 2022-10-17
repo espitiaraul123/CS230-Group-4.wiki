@@ -22,6 +22,7 @@ Private companies that would like to encourage their employees to stay healthy b
 
 ### **D. Teams**
 
+[Here](https://docs.google.com/document/d/1KLzjQuT3Mib44uZM12BOx6VZgq65LBFHfePxnlKU3JM/edit?usp=sharing) (Temporary until I can find a way to stick pictures onto Github.)
 ### **E. Strategy** Our 5 Year Strategy
 
 **Year 1**
