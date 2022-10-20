@@ -10,4 +10,10 @@ _Accountability_-It is expected of all employees be responsible for any and all 
 
 _Communication_-Employees are to keep in contact with both other employees and management in order to work to be completed in a timely fashion. 
 
+_Time_conscious_-All assignment should be completed on time and all employees should arrive to work on time
+
+_Quality_-Every employee should strive to offer quality services to our clients
+
+
+
 ### **B. Board**
