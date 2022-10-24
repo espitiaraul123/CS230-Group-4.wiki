@@ -14,6 +14,7 @@ _Time_conscious_-All assignment should be completed on time and all employees sh
 
 _Quality_-Every employee should strive to offer quality services to our clients
 
-
-
 ### **B. Board**
+
+_Dr. Fei-Fei Li_
+(Bio WIP)
