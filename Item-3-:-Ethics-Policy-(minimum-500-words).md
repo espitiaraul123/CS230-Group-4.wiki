@@ -19,4 +19,4 @@ _Quality_-Every employee should strive to offer quality services to our clients
 _Dr. Fei-Fei Li_
 (Bio WIP)
 
-_Cathy Pearl_ -Cathy Pearl is Head of Conversation Design Outreach at Google.
+_Cathy Pearl_ -Cathy Pearl is Head of Conversation Design Outreach at Google. Before joining Google, Cathy was the VP of user experience at Sensely, whose virtual nurse avatar, Molly, helps people engage with their health. We chose her to be one of the members of the board because of her experience and what she has done in the past which will help our AI to be more interesting and interactive to help with people's mental health in the future.
