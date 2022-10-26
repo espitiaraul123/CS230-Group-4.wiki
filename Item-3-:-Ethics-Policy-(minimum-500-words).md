@@ -19,4 +19,4 @@ _Quality_-Every employee should strive to offer quality services to our clients
 _Dr. Fei-Fei Li_
 (Bio WIP)
 
-_Cathy Pearl_
+_Cathy Pearl_ -Cathy Pearl is Head of Conversation Design Outreach at Google.
