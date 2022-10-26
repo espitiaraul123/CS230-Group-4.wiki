@@ -18,3 +18,5 @@ _Quality_-Every employee should strive to offer quality services to our clients
 
 _Dr. Fei-Fei Li_
 (Bio WIP)
+
+_Cathy Pearl_
