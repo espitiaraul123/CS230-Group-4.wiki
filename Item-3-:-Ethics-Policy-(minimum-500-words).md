@@ -16,7 +16,8 @@ _Quality_-Every employee should strive to offer quality services to our clients
 
 ### **B. Board**
 
-_Dr. Fei-Fei Li_
-(Bio WIP)
+_Dr. Fei-Fei Li_-Fei-Fei Li is a Co-Director of the Stanford Institute for Human-Centered Artificial Intelligence along with being the Co-Director of their Vision and Learning Lab. Before this, Fei-Fei was an assistant professor at the Electrical and Computer Engineering Department at University of Illinois Urbana-Champaign and the Computer Science Department at Princeton University. We chose her to be one of the member of the board because of her work with AI and how she is educating the next generation of AI technologists. Along with this, her recent work in the medical field would prove useful with our focus on mental health. 
 
 _Cathy Pearl_ -Cathy Pearl is Head of Conversation Design Outreach at Google. Before joining Google, Cathy was the VP of user experience at Sensely, whose virtual nurse avatar, Molly, helps people engage with their health. We chose her to be one of the members of the board because of her experience and what she has done in the past which will help our AI to be more interesting and interactive to help with people's mental health in the future.
+
+
