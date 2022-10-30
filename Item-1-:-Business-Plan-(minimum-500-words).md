@@ -21,6 +21,8 @@ We also believe in protecting those that protect us, so we will be partnering wi
 Private companies that would like to encourage their employees to stay healthy by providing free mental health services will be offered a discounted price depending on how large they are, so all their employees can access our services free of charge to them.
 
 ### **D. Teams**
+<img width="190" alt="Screenshot 2022-10-29 at 6 07 29 PM" src="https://user-images.githubusercontent.com/111609608/198858128-4e82dac9-8782-42f4-b6d7-0bc5aa7bdba7.png">
+
 
 [Here](https://docs.google.com/document/d/1KLzjQuT3Mib44uZM12BOx6VZgq65LBFHfePxnlKU3JM/edit?usp=sharing) (Temporary until I can find a way to stick pictures onto Github.)
 ### **E. Strategy** Our 5 Year Strategy
