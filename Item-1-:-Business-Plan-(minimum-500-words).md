@@ -22,16 +22,21 @@ Private companies that would like to encourage their employees to stay healthy b
 
 ### **D. Teams**
 <img width="190" alt="Screenshot 2022-10-29 at 6 07 29 PM" src="https://user-images.githubusercontent.com/111609608/198858128-4e82dac9-8782-42f4-b6d7-0bc5aa7bdba7.png">
+
 Abia Khan is the Chair of the company Instant Mental Health. In the past, Abia has served as a leader of the TeensReach Program at the San Jose West Valley Branch Library. She facilitated and organized meetings and events related to the Program. Abia’s strengths include being passionate about mental health, and handling meetings and deadlines. She educated herself about mental health and how mental health affects each individual differently. Abia can facilitate meetings and knows how to convey the message effectively. 
 
 <img width="192" alt="Screenshot 2022-10-29 at 6 08 44 PM" src="https://user-images.githubusercontent.com/111609608/198858152-6cfc4a7c-0167-4a0d-9e84-4bf7532cc21a.png">
+
 Breanne Loo is the Lead programmer and AI handler of Instant Mental Health. Breanne has served as a programmer at the Hong Fook Center. She was in charge of debugging and updating problematic software for the center. Breanne had also been educated in the workings of Artificial Intelligence. Her strengths include being efficient at coding and acting as a motivator for her programming team. 
 
 <img width="189" alt="Screenshot 2022-10-29 at 6 09 35 PM" src="https://user-images.githubusercontent.com/111609608/198858162-abe1b3da-d857-4ad0-a55e-522b19077a5a.png">
+
 Edwin Gatheru is the Social Media Manager for Instant Mental Health. Edwin has served as a Social Media Manager for Joy International Church Center. He ensured all social media platforms for the Church were up to date. For example, uploading daily motivation and posting upcoming events ahead of time. Edwin’s strengths include being time conscious and maintaining social presence across all platforms.
 
 <img width="165" alt="Screenshot 2022-10-29 at 6 10 25 PM" src="https://user-images.githubusercontent.com/111609608/198858173-0c474efd-e9eb-458a-a853-53cd00644438.png">
+
 Raul Espitia is the Product Manager for Instant Mental Health. Raul is an experienced developer, pursuing a degree in Computer Science at CSU East Bay, with an understanding of what it takes to create a product that meets people’s needs. Having designed and developed multiple apps on his own that have accumulated over 100k downloads, Raul has learned the relationship between each aspect of creating a product and how they come together to benefit users.
+
 
 [Here](https://docs.google.com/document/d/1KLzjQuT3Mib44uZM12BOx6VZgq65LBFHfePxnlKU3JM/edit?usp=sharing) (Temporary until I can find a way to stick pictures onto Github.)
 ### **E. Strategy** Our 5 Year Strategy
