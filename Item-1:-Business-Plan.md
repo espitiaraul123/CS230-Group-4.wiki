@@ -3,11 +3,11 @@
 Instant Mental Health
 
 ### **B. Long-Term Vision Statement**
-The goals are to support and motivate people about mental health through AI. For people to receive help and guidance through Artificial Intelligence.
+The goal is to support and motivate people about mental health through AI. For people to receive help and guidance through Artificial Intelligence. The goal is to have 24/7 service through AI available to people regarding mental health. 
 
-The idea came from people who have experience with mental health and want to educate people about mental health.
+The idea came from people who have experienced mental illness(es) and want to educate others about mental health. This idea also came from the idea of the topic mental health being a stigma which needs to end. The stigma around mental illness needs to stop. 
 
-The purpose and mission is to support and motivate people about mental health through AI. For people to receive help and guidance through Artificial Intelligence.
+The purpose and mission of the company Instant Mental Health is to support and motivate people about mental health through AI. For people to receive help and guidance through Artificial Intelligence. 
 
 1. On what platform will this be influential to people?
 2. Through this platform, how can we make education and help people about mental health?
