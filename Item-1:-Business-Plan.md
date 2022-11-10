@@ -7,7 +7,7 @@ The goal is to support and motivate people about mental health through AI. For p
 
 The idea came from people who have experienced mental illness(es) and want to educate others about mental health. This idea also came from the idea of the topic mental health being a stigma which needs to end. The stigma around mental illness needs to stop. 
 
-The purpose and mission of the company Instant Mental Health is to support and motivate people about mental health through AI. For people to receive help and guidance through Artificial Intelligence which will be available 24/7.
+The purpose and mission of the company Instant Mental Health is to support and motivate people about mental health through AI. For people to receive help and guidance through Artificial Intelligence. 
 
 This will be valuable to the society since mental health will be spoken about without any fear of being judged and the service will be available 24/7. 
 
