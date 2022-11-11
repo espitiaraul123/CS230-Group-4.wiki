@@ -1,18 +1,18 @@
 ### **A. Core Items**
 
-_Trust_-Employees must follow on their word and complete the task at hand. 
+_Trust_ - Employees must follow on their word and complete the task at hand. 
 
-_Fairness_-All employees are to be treated with respect and integrity regardless of their age, race, gender, ethnicity, or religion.  
+_Fairness_ - All employees are to be treated with respect and integrity regardless of their age, race, gender, ethnicity, or religion.  
 
-_Professionalism_-This is a workspace where we expect you to put out your very best. There is little to no place for silliness or carelessness of any kind.  
+_Professionalism_ - This is a workspace where we expect employees to put their very best. There is little to no place for carelessness of any kind. 
 
-_Accountability_-It is expected of all employees be responsible for any and all misdemeanors and work that can happen in this workspace.
+_Accountability_ - It is expected of all employees be responsible for any and all misdemeanors. Employees must work to ensure that the tasks are completed properly and efficiently. 
 
-_Communication_-Employees are to keep in contact with both other employees and management in order to work to be completed in a timely fashion. 
+_Communication_ - Employees are to keep in contact with other employees and management(s) in order for the work to be completed in a timely manner. Employees should be on the same pace and keep each other looped in. 
 
-_Time_conscious_-All assignment should be completed on time and all employees should arrive to work on time
+_Time_conscious_ - All assignments/tasks should be completed within the deadlines and all employees should arrive to work on time. 
 
-_Quality_-Every employee should strive to offer quality services to our clients
+_Quality_ - Every employee should strive to offer the best quality of services to our clients. 
 
 ### **B. Board**
 
