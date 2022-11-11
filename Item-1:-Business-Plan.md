@@ -33,7 +33,7 @@ Microsoft would be interested in the company Instant Mental Health since we will
 ### **D. Teams**
 <img width="190" alt="Screenshot 2022-10-29 at 6 07 29 PM" src="https://user-images.githubusercontent.com/111609608/198858128-4e82dac9-8782-42f4-b6d7-0bc5aa7bdba7.png">
 
-Abia Khan is the Chair of the company Instant Mental Health. In the past, Abia has served as a leader of the TeensReach Program at the San Jose West Valley Branch Library. She facilitated and organized meetings and events related to the Program. Abia’s strengths include being passionate about mental health, and handling meetings and deadlines. She educated herself about mental health and how mental health affects each individual differently. Abia can facilitate meetings and knows how to convey the message effectively. 
+Abia Khan is the Chair of Instant Mental Health. In the past, Abia has served as a leader of the TeensReach Program at the San Jose West Valley Branch Library. She facilitated and organized meetings and events related to the Program. Abia’s strengths include being passionate about mental health, and handling meetings and deadlines. She educated herself about mental health and how mental health affects each individual differently. Abia can facilitate meetings and knows how to convey the message effectively. 
 
 <img width="192" alt="Screenshot 2022-10-29 at 6 08 44 PM" src="https://user-images.githubusercontent.com/111609608/198858152-6cfc4a7c-0167-4a0d-9e84-4bf7532cc21a.png">
 
