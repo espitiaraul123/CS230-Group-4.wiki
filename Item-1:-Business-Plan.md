@@ -18,7 +18,7 @@ Key Questions:
 3. How would AI work in these scenarios?
 4. What would AI do and how will AI work?
 
-### **C. External opportunities that exist**
+### **C. External Opportunities that Exist**
 
 Instant Mental Health is a company that focuses on the betterment of people. We believe that no one should be denied access to our services due to unforeseen circumstances in their lives. We understand that those in need of therapy are facing difficult situations in their lives. Therefore, in order to ease the process of introducing new users to our services and to make our users comfortable, we will be partnering up with online celebrities, such as YouTubers and social media influencers. They can provide coupon code(s) to their viewers which will allow them one free therapy session to get them introduced with our company. This will make our brand more recognizable to the general public and will allow us to gain trust from our users before they sign up for a paid subscription to continue getting access to our services.
 We also believe in protecting those that protect us. We will be partnering with schools, the military, and the government to provide our services free of charge to students and staff, members of the military, and the public service workers.
