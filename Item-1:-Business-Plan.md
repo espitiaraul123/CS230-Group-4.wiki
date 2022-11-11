@@ -62,7 +62,7 @@ Key Results:
 
 * Test prototype on 10k people
 
-* Get an approval rating from the testers of at least 80%
+* Get an approval rating from at least 80% of the testers 
 
 **Year 2**
 
@@ -70,6 +70,7 @@ Objective:
 * Release Instant Mental Health to the public
 
 Key Results:
+
 * Earn a satisfaction score of 90%
 
 * Gain 100k followers on social media
@@ -83,9 +84,9 @@ Objective:
 
 Key Results:
 
-* Hire 100 celebrities to promote us
+* Hire 100 celebrities to promote Instant Mental Health
 
-* Have 1M people subscribe to our free trial
+* Have 1Million people subscribe to our free trial
 
 * Have 50% of our free trial users sign up for a full membership
 
@@ -104,10 +105,22 @@ Key Results:
 * Be the #1 app in the Health & Fitness category
 
 **Year 5**
+
 Objective:
+
+* Have artificial intelligence established effectively 
+
 Key Results:
 
-The closest potential competitor to our company is BetterHelp, an app that provides online therapy through phone, text, and video calls. The app is similar to ours with how it makes therapy more accessible to people. Although our company will focus more on providing emergency mental health care, we can still look at BetterHelp and how it is becoming a household name as inspiration. A key aspect of BetterHelp that our company can learn from, is how it has used celebrities to grow its brand awareness. The company has sponsored celebrities of all sizes to promote their services, knowing that new user’s are more likely to try their app when recommended by those they feel they can trust. This is something our own company can do to build a user base and grow our business.
+* Customers use the app and website to access help and support 24/7 through AI 
+
+* Users are comfortable communicating with AI 
+
+
+The closest potential competitor to our company is BetterHelp, an app that provides online therapy through phone, text, and video calls. The app is similar to our company of how BetterHelp makes therapy more accessible to people. Although our company will focus more on providing mental health care through AI, we still look at how BetterHelp is becoming an inspiration. A key aspect of BetterHelp that our company can learn from is how BetterHelp has used celebrities to grow the company brand awareness. The company has sponsored celebrities around the world to promote their services, knowing that new users are more likely to try their app when recommended by those they feel they can trust. This is a strategy our company can do to build a user base and grow our business.
+
+Instant Mental Health will provide mental health care which will be different from other companies since the users will communicate with AI for their services. 
 
 ### **F. Slogan**
-Giving Mental Support Through Artificial Intelligence
+
+Providing Mental Support Through Artificial Intelligence 
