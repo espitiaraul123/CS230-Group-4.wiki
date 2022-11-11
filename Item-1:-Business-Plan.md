@@ -25,6 +25,7 @@ We also believe in protecting those that protect us. We will be partnering with 
 
 Private companies, like Microsoft, can partner with us to improve their mental health benefits which they provide to employees.
 Microsoft's CARES Program:
+
 https://www.microsoft.com/en-in/microsoftlivewell365/microsoft-cares.aspx
 
 Microsoft would be interested in the company Instant Mental Health since we will provide their employees with a discount for the services they use if they partner with us. Microsoft's CARES Program offers mental health services to their employees. Hence, Microsoft would join us at conferences to help promote Instant Mental Health. 
