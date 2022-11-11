@@ -22,7 +22,9 @@ Key Questions:
 
 Instant Mental Health is a company that focuses on the betterment of people. We believe that no one should be denied access to our services due to unforeseen circumstances in their lives. We understand that those in need of therapy are facing difficult situations in their lives. Therefore, in order to ease the process of introducing new users to our services and to make our users comfortable, we will be partnering up with online celebrities, such as YouTubers and social media influencers. They can provide coupon code(s) to their viewers which will allow them one free therapy session to get them introduced with our company. This will make our brand more recognizable to the general public and will allow us to gain trust from our users before they sign up for a paid subscription to continue getting access to our services.
 We also believe in protecting those that protect us. We will be partnering with schools, the military, and the government to provide our services free of charge to students and staff, members of the military, and the public service workers.
-Private companies that encourage their employees to stay healthy by providing free mental health services will be offered a discounted price depending on how large they are, so that all their employees can access our services free of charge.
+Private companies, like Microsoft, can partner with us to improve their mental health benefits that they provide to employees.
+Microsoft CARES program:
+https://www.microsoft.com/en-in/microsoftlivewell365/microsoft-cares.aspx
 
 ### **D. Teams**
 <img width="190" alt="Screenshot 2022-10-29 at 6 07 29 PM" src="https://user-images.githubusercontent.com/111609608/198858128-4e82dac9-8782-42f4-b6d7-0bc5aa7bdba7.png">
