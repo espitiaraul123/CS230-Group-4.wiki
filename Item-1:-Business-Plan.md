@@ -48,7 +48,7 @@ Edwin Gatheru is the Social Media Manager for Instant Mental Health. Edwin has s
 Raul Espitia is the Product Manager for Instant Mental Health. Raul is an experienced developer, pursuing a degree in Computer Science at CSU East Bay, with an understanding of what it takes to create a product that meets people’s needs. Having designed and developed multiple apps on his own that have accumulated over 100k downloads, Raul has learned the relationship between each aspect of creating a product and how they come together to benefit users.
 
 
-### **E. Strategy** Our 5 Year Strategy
+### **E. Strategy** : Our 5 Year Strategy
 
 **Year 1**
 
