@@ -12,4 +12,4 @@ We will use the website and the app to promote Instant Mental Health.
    
 
 ### **B. Priorities**
-The first experiment we will test will be to conduct a therapy session amongst ourselves. We will have one person be a therapist and another person a client. We will conduct a therapy session and switch roles amongst the team and gather data from those sessions. For AI to work effectively and help people, we will first test on our team. We want to help people in the best way possible, so we will first test our team to check whether AI and the functions work accurately. 
+The first experiment we will test will be to conduct a therapy session amongst ourselves. We will have one person be a therapist and another person a client. We will conduct a therapy session and switch roles amongst the team and gather data from those sessions. For AI to work effectively and help people, we will first test on our team. We want to help people in the best way possible, so we will first test on our team to check whether AI and the functions work accurately. 
