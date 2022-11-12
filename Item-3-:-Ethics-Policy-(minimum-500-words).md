@@ -6,7 +6,7 @@ _Fairness_ - All employees are to be treated with respect and integrity regardle
 
 _Professionalism_ - This is a workspace where we expect employees to put their very best. There is little to no place for carelessness of any kind. No jokes or discrimination shall be made by anyone. 
 
-_Mental Health_ -
+_Mental Health_ - Employees must be educated about mental illnesses and how to help people with their mental health. Employees must be respectful and open-minded about mental health. Employees shall not judge or discriminate anyone. Employees must seek to help people with their mental health using Artificial Intelligence. 
 
 _Accountability_ - It is expected of all employees be responsible for any and all misdemeanors. Employees must work to ensure that the tasks are completed properly and efficiently. 
 
@@ -14,7 +14,7 @@ _Communication_ - Employees are to keep in contact with other employees and mana
 
 _Time_conscious_ - All assignments/tasks should be completed within the deadlines and all employees should arrive to work on time. 
 
-_Quality_ - Every employee should strive to offer the best quality of services to our clients. 
+_Quality_ - Every employee should strive to offer the best quality of services to our clients. Employees must make sure that AI is working effectively without any issues. 
 
 ### **B. Board**
 
