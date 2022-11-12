@@ -1,6 +1,4 @@
 ### **A. Core Values**
-How do you want to be thought of? What are the details of the core values of the company?
-
 We want to be thought of as a company that uses Artificial Intelligence to help people with their mental health. We want to be thought of as a company that is customer friendly and reachable to people where ever they are located. 
 The core values of Instant Mental Health are using AI, being aware and educated about mental health, and helping people around the world. We value our customers. Our core value is to provide the best service(s) to the users. 
 
