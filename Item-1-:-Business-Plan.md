@@ -43,7 +43,7 @@ Breanne Loo is the Lead programmer and AI handler of Instant Mental Health. Brea
 
 Edwin Gatheru is the Social Media Manager for Instant Mental Health. Edwin has served as a Social Media Manager for Joy International Church Center. He ensured all social media platforms for the Church were up to date. For example, uploading daily motivation and posting upcoming events ahead of time. Edwin’s strengths include being time conscious and maintaining social presence across all platforms.
 
-<img width="165" alt="Screenshot 2022-10-29 at 6 10 25 PM" src="https://user-images.githubusercontent.com/111609608/198858173-0c474efd-e9eb-458a-a853-53cd00644438.png">
+![Screenshot 2022-11-11 174338 (2)](https://user-images.githubusercontent.com/73984984/201450952-9f1ee205-b9dc-43ab-b7d4-b224cb30db7c.jpg)
 
 Raul Espitia is the Product Manager for Instant Mental Health. Raul is an experienced developer, pursuing a degree in Computer Science at CSU East Bay, with an understanding of what it takes to create a product that meets people’s needs. Having designed and developed multiple apps on his own that have accumulated over 100k downloads, Raul has learned the relationship between each aspect of creating a product and how they come together to benefit users.
 
