@@ -6,7 +6,9 @@ First, we will gather real world data which will help us understand and realisti
 Second, after gathering the data, we will clean and process the data, and store the clean data before using the data. This will help with fixing errors, omitting garbage data, and substituting the data with good data to improve the data quality. We will gather more data by having more sessions with people and have a therapist to assist us with the therapy sessions. In the long run, the AI will understand the words spoken better between the therapist and the client. 
 Thirdly, we will create and train the algorithm. From the data we have gathered, algorithms will be necessary to create predictions so that the AI can learn from the database. The training will help the AI understand and discriminate against various inputs to come up with accurate outputs. If the AI does not properly interpret data, we will analyze the result(s) to help us get to the bottom of what happened and why. By figuring out the problem, the knowledge we gain will help us create a better and more innovative system of AI. 
  
-The platform we will use for AI will be on a website and an app. The app and website will have the same information. The user can decide which platform they are comfortable using. The website and app’s name will be Instant Mental Health. Python will be used as the programming language. Python is easier to use and has a great support system for AI frameworks. Python has flexible tools. Python is extensible, has a large number of libraries, and a vast community of Python developers. 
+The platform we will use for AI will be on a website and an app. The app and website will have the same information. The user can decide which platform they are comfortable using. The website and app’s name will be Instant Mental Health. Python will be used as the programming language. Python is easier to use and has a great support system for AI frameworks. Python has flexible tools. Python is extensible, has a large number of libraries, and a vast community of Python developers.
+
+We will use the website and the app to promote Instant Mental Health. 
    
 
 ### **B. Priorities**
