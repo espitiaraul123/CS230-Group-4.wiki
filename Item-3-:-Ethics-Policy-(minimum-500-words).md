@@ -6,6 +6,8 @@ _Fairness_ - All employees are to be treated with respect and integrity regardle
 
 _Professionalism_ - This is a workspace where we expect employees to put their very best. There is little to no place for carelessness of any kind. No jokes or discrimination shall be made by anyone. 
 
+_Mental Health_ -
+
 _Accountability_ - It is expected of all employees be responsible for any and all misdemeanors. Employees must work to ensure that the tasks are completed properly and efficiently. 
 
 _Communication_ - Employees are to keep in contact with other employees and management(s) in order for the work to be completed in a timely manner. Employees should be on the same pace and keep each other looped in. 
