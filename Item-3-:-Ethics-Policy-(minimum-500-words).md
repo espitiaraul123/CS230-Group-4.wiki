@@ -12,7 +12,7 @@ _Accountability_ - It is expected of all employees be responsible for any and al
 
 _Communication_ - Employees are to keep in contact with other employees and management(s) in order for the work to be completed in a timely manner. Employees should be on the same pace and keep each other looped in. 
 
-_Time_conscious_ - All assignments/tasks should be completed within the deadlines and all employees should arrive to work on time. 
+_Time_Conscious_ - All assignments/tasks should be completed within the deadlines and all employees should arrive to work on time. 
 
 _Quality_ - Every employee should strive to offer the best quality of services to our clients. Employees must make sure that AI is working effectively without any issues. 
 
